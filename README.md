@@ -1,0 +1,1 @@
+A small benchmark/experiment of passing an object without padding to a hasher as a byte slice.
