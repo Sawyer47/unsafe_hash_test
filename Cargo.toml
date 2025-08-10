@@ -1,0 +1,19 @@
+[package]
+name = "hash_test"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "foo"
+path = "src/foo.rs"
+
+[[bin]]
+name = "foobin"
+path = "src/main.rs"
+
+[dependencies]
+ahash = { version = "0.8.11", features = ["std"]}
+foldhash = "0.1.5"
+rapidhash = "1.4.0"
+rustc-hash = "2.1.1"
+xxhash-rust = { version = "0.8.15", features = ["xxh3"] }
